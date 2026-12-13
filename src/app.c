@@ -468,7 +468,7 @@ void app_new(int argc, char *argv[], const char *geometry_string)
     gtk_window_set_resizable(GTK_WINDOW(app_window), TRUE);
 
     /* build menus */
-    app_mainwindow_add_part(app_window, GTK_WIDGET(menus_create(NULL)), FALSE, FALSE, 0);
+    app_mainwindow_add_part(app_window, GTK_WIDGET(menus_create()), FALSE, FALSE, 0);
 
     /* build toolbar */
     widget = build_toolbar();
