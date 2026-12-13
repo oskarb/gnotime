@@ -757,7 +757,7 @@ static gboolean decide_policy_cb(
             WEBKIT_NAVIGATION_POLICY_DECISION (decision);
 
         WebKitNavigationAction* action =
-            webkit_navigation_policy_decision_get_navigation_action(decision);
+            webkit_navigation_policy_decision_get_navigation_action(navigation_decision);
 
         WebKitURIRequest* request =
             webkit_navigation_action_get_request(action);
