@@ -10,10 +10,9 @@ URL:            http://gttr.sourceforge.net/
 Source0:        http://dl.sf.net/gttr/%{name}-%{version}.tar.gz
 BuildRoot:      %{_tmppath}/%{name}-%{version}-%{release}-root-%(%{__id_u} -n)
 
-BuildRequires:  webkit2gtk4.0-devel
+BuildRequires:  webkit2gtk4.1-devel
 BuildRequires:  libxml2-devel
 BuildRequires:  popt
-BuildRequires:  scrollkeeper >= 0:0.3.5
 BuildRequires:  gtk3-devel >= 0:3.20.0
 BuildRequires:  fontconfig-devel >= 0:2.0
 BuildRequires:  glib2-devel >= 0:2.0
@@ -21,7 +20,6 @@ BuildRequires:  libtool
 BuildRequires:  automake
 BuildRequires:  autoconf
 BuildRequires:  guile22-devel >= 0:2.2.0
-BuildRequires:  scrollkeeper
 BuildRequires:  gettext
 BuildRequires:  desktop-file-utils
 BuildRequires:  qof-devel
@@ -69,13 +67,11 @@ rm -rf $RPM_BUILD_ROOT%{_localstatedir}
 rm -rf $RPM_BUILD_ROOT
 
 %post
-scrollkeeper-update -q -o %{_datadir}/omf/gnotime || :
 /sbin/ldconfig
 
 %preun
 
 %postun
-scrollkeeper-update -q || :
 /sbin/ldconfig
 
 %files -f %{name}.lang
@@ -89,6 +85,9 @@ scrollkeeper-update -q || :
 %{_datadir}/pixmaps/gnotime_128x128.png
 
 %changelog
+* Sat Dec 12 2026 Oskar Berggren <oskar.berggren@gmail.com> - 0:2.99.1-0.fdr.1
+- Reflect dependency changes for Gnotime 2.99.1 and building on Fedora 43.
+
 * Sun Oct 22 2023 Oskar Berggren <oskar.berggren@gmail.com> - 0:2.99.0-0.fdr.1
 - Resurrected this SPEC file and updated it to reflect dependency changes
   in Gnotime 2.99.
