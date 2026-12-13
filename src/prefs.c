@@ -332,7 +332,7 @@ static void toolbar_sensitive_cb(GtkWidget *w, PrefsDialog *odlg)
 
 /* ============================================================== */
 
-static gboolean save_on_idle_cb()
+static gboolean save_on_idle_cb(gpointer user_data_unused)
 {
     save_properties();
 
