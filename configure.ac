@@ -47,7 +47,6 @@ dnl *****************************************
 GLIB_REQUIRED=2.40.2
 GTK_REQUIRED=3.10.0
 LIBXML2_REQUIRED=2.9.1
-SCROLLKEEPER_BUILD_REQUIRED=0.8.1
 LIBQOF_REQUIRED_MIN=0.8.6
 LIBDBUS_REQUIRED_MIN=0.100.2
 X11_REQUIRED=1.6.2
@@ -136,16 +135,6 @@ PKG_CHECK_MODULES(LIBXML2, libxml-2.0 >= $LIBXML2_REQUIRED)
 AC_SUBST(LIBXML2_CFLAGS)
 AC_SUBST(LIBXML2_LIBS)
 
-dnl *****************************
-dnl scrollkeeper
-dnl *****************************
-dnl To substitute into the gnotime.spec
-AC_SUBST(SCROLLKEEPER_BUILD_REQUIRED)
-AC_PATH_PROG(SK_CONFIG, scrollkeeper-config,no)
-if test x$SK_CONFIG = xno; then
-	AC_MSG_ERROR(cannot find scrollkeeper-config.  In order to properly install the documentation please install the scrollkeeper package: http://scrollkeeper.sourceforge.net)
-fi
-AC_SUBST(SK_CONFIG)
 
 dnl *****************************
 dnl popt is needed 

@@ -49,7 +49,6 @@ libwebkit2gtk-4.1-dev
 libqof-dev
 libxss-dev
 libxml2-dev
-scrollkeeper
 ```
 
 Developers and maintainers also need:
