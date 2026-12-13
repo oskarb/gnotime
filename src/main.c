@@ -299,7 +299,7 @@ static gboolean backups_exist(const char *xml_filepath)
 
     g_object_unref(data_file);
     g_object_unref(data_dir_file);
-    g_object_unref(data_dir);
+    g_dir_close(data_dir);
     g_free(data_dir_path);
     g_free(data_file_name);
     return result;
