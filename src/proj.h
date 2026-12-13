@@ -28,15 +28,7 @@
  * only through the setters and getters defined in this file.
  */
 
-#ifdef TIME_WITH_SYS_TIME
-#include <sys/time.h>
 #include <time.h>
-#else
-#ifdef TM_IN_SYS_TIME
-#include <sys/time.h>
-#endif /* TM_IN_SYS_TIME */
-#include <time.h>
-#endif /* TIME_WITH_SYS_TIME */
 
 /* hack alert -- these are hard-coded enums; they should
  * probably be replaced by a system of user-defined

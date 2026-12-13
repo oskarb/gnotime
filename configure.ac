@@ -157,8 +157,7 @@ AC_TYPE_OFF_T
 AC_TYPE_PID_T
 AC_TYPE_SIZE_T
 AC_CHECK_MEMBERS([struct stat.st_rdev])
-AC_HEADER_TIME
-AC_STRUCT_TM
+AC_CHECK_HEADERS_ONCE([sys/time.h])
 AC_TYPE_UID_T
 
 dnl *****************************
