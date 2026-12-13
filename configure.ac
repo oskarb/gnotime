@@ -5,7 +5,7 @@ dnl For AC_CONFIG_SRCDIR I picked gtt.h because it's more unique than our main.c
 AC_CONFIG_SRCDIR([src/gtt.h])
 AM_INIT_AUTOMAKE
 
-AM_CONFIG_HEADER(config.h)
+AC_CONFIG_HEADERS([config.h])
 
 AC_CONFIG_MACRO_DIR([m4])
 
