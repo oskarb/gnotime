@@ -45,7 +45,7 @@ guile-2.0-dev (or 2.2)
 libdbus-glib-1-dev
 libglib2.0-dev
 libgtk-3-dev
-libwebkit2gtk-4.0-de
+libwebkit2gtk-4.1-dev
 libqof-dev
 libxss-dev
 libxml2-dev

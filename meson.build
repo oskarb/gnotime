@@ -29,7 +29,7 @@ xscrnsaver_req = '>= 1.2.2'
 dbus_glib_dep = dependency('dbus-glib-1', required: false, version: dbus_glib_req)
 glib_dep = dependency('glib-2.0', version: glib_req)
 gtk_dep = dependency('gtk+-2.0', version: gtk_req)
-webkit_gtk_dep = dependency('webkit2gtk-4.0', version: gtk_html_req)
+webkit_gtk_dep = dependency('webkit2gtk-4.1', version: webkit_gtk_req)
 guile_dep = dependency('guile-2.0', version: guile_req)
 libxml_dep = dependency('libxml-2.0', version: libxml_req)
 qof_dep = dependency('qof', version: qof_req)

@@ -122,7 +122,7 @@ dnl *******************************
 dnl WebKitGTK
 dnl *******************************
 
-PKG_CHECK_MODULES(WEBKITGTK, webkit2gtk-4.0 >= $WEBKITGTK_REQUIRED)
+PKG_CHECK_MODULES(WEBKITGTK, webkit2gtk-4.1 >= $WEBKITGTK_REQUIRED)
 AC_SUBST(WEBKITGTK_CFLAGS)
 AC_SUBST(WEBKITGTK_LIBS)
 
