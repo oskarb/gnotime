@@ -28,11 +28,14 @@ Status
 After being stale since about 2013 there is renewed development of GnoTime.
 This is being managed on [GitHub](https://github.com/GnoTime/gnotime).
 
-As of October 2023, the dev branch has been updated to build on Ubuntu 18.04
-as the oldest platform known to work. It is also known to build on Fedora 37.
-
 The program has been updated to use GTK 3, WebkitGTK, and to no longer depend on
-obsolete Gnome libraries. 
+obsolete Gnome libraries.
+
+  * October 2023, the dev branch has been updated to build on Ubuntu 18.04
+    as the oldest platform known to work. It is also known to build on Fedora 37.
+
+  * December 2026, the dev branch has been updated to build on Ubuntu 24.04
+    and Fedora 43.
 
 Building
 --------
@@ -58,17 +61,18 @@ glade (e.g. v3.22)
 
 ### QOF Query Object Framework
 One pre-requiste to building this is the `qof` package.
-It is not distributed by distros, by default.
+It is not distributed by distros, by default. The GnoTime project
+provides current source:
 
 QOF on github:
- * https://github.com/codehelp/qof
+ * https://github.com/GnoTime/qof
 
 QOF Documentation:
- * http://qof.sourceforge.net/doxy/main.html
+ * (DEAD LINK) http://qof.sourceforge.net/doxy/main.html
 
 It's not hard to build:
 ```
-git clone https://github.com/codehelp/qof
+git clone https://github.com/GnoTime/qof
 ./autogen.sh
 ./configure
 make
@@ -76,7 +80,7 @@ sudo make install
 ```
 
 
-### Build steps:
+### Build steps
 ```
 NOCONFIGURE=true ./autogen.sh
 mkdir build; cd build
