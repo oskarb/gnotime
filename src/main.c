@@ -182,7 +182,7 @@ static int create_data_dir(const char *fpath)
         {
             /* If we are here, directory does not exist. */
             /* Try to create it */
-            rc = mkdir(filepath, S_IRWXU);
+            rc = g_mkdir_with_parents(filepath, S_IRWXU);
             if (0 == rc)
             {
                 /* If we are here, the create directory succeeded. */
